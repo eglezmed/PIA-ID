@@ -25,7 +25,15 @@ namespace ProyectoAris {
         readonly ToolTip toolTip = new ToolTip();
 
         bool isAgitador= false;
-            
+
+        [System.ComponentModel.Category("Apariencia")]
+        [System.ComponentModel.Description("Cambia la imagen interna del reactor")]
+        public Image ImagenReactor
+        {
+            // Si marca error rojo, verificar el nombre en Propiedades.
+            get { return picturBoxModulo.Image; }
+            set { picturBoxModulo.Image = value; }
+        }
 
         public ControlReactores() {
             InitializeComponent();

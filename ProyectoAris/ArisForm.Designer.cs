@@ -24,6 +24,7 @@
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ArisForm));
             this.timerCalendario = new System.Windows.Forms.Timer(this.components);
             this.menuStripP = new System.Windows.Forms.MenuStrip();
             this.puertosToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -70,7 +71,7 @@
             this.configuracionesToolStripMenuItem});
             this.menuStripP.Location = new System.Drawing.Point(0, 0);
             this.menuStripP.Name = "menuStripP";
-            this.menuStripP.Size = new System.Drawing.Size(1262, 28);
+            this.menuStripP.Size = new System.Drawing.Size(1262, 33);
             this.menuStripP.TabIndex = 0;
             this.menuStripP.Text = "menuStrip1";
             // 
@@ -78,7 +79,7 @@
             // 
             this.puertosToolStripMenuItem.Image = global::ProyectoAris.Properties.Resources.cable_vga;
             this.puertosToolStripMenuItem.Name = "puertosToolStripMenuItem";
-            this.puertosToolStripMenuItem.Size = new System.Drawing.Size(92, 24);
+            this.puertosToolStripMenuItem.Size = new System.Drawing.Size(108, 29);
             this.puertosToolStripMenuItem.Text = "Puertos";
             this.puertosToolStripMenuItem.Click += new System.EventHandler(this.PuertoButton_Click);
             // 
@@ -86,7 +87,7 @@
             // 
             this.calendarioToolStripMenuItem.Image = global::ProyectoAris.Properties.Resources.calendar;
             this.calendarioToolStripMenuItem.Name = "calendarioToolStripMenuItem";
-            this.calendarioToolStripMenuItem.Size = new System.Drawing.Size(115, 24);
+            this.calendarioToolStripMenuItem.Size = new System.Drawing.Size(132, 29);
             this.calendarioToolStripMenuItem.Text = "Calendario";
             this.calendarioToolStripMenuItem.Click += new System.EventHandler(this.ButtonCalendar_Click);
             // 
@@ -103,62 +104,62 @@
             this.trasvaseToolStripMenuItem});
             this.configuracionesToolStripMenuItem.Image = global::ProyectoAris.Properties.Resources.configuraciones;
             this.configuracionesToolStripMenuItem.Name = "configuracionesToolStripMenuItem";
-            this.configuracionesToolStripMenuItem.Size = new System.Drawing.Size(150, 24);
+            this.configuracionesToolStripMenuItem.Size = new System.Drawing.Size(176, 29);
             this.configuracionesToolStripMenuItem.Text = "Configuraciones";
             // 
             // poyectoToolStripMenuItem
             // 
             this.poyectoToolStripMenuItem.Name = "poyectoToolStripMenuItem";
-            this.poyectoToolStripMenuItem.Size = new System.Drawing.Size(232, 26);
+            this.poyectoToolStripMenuItem.Size = new System.Drawing.Size(277, 34);
             this.poyectoToolStripMenuItem.Text = "Proyecto";
             this.poyectoToolStripMenuItem.Click += new System.EventHandler(this.PoyectoToolStripMenuItem_Click);
             // 
             // residenciasToolStripMenuItem
             // 
             this.residenciasToolStripMenuItem.Name = "residenciasToolStripMenuItem";
-            this.residenciasToolStripMenuItem.Size = new System.Drawing.Size(232, 26);
+            this.residenciasToolStripMenuItem.Size = new System.Drawing.Size(277, 34);
             this.residenciasToolStripMenuItem.Text = "Residencias";
             this.residenciasToolStripMenuItem.Click += new System.EventHandler(this.ResidenciasToolStripMenuItem_Click);
             // 
             // exportarExcelToolStripMenuItem
             // 
             this.exportarExcelToolStripMenuItem.Name = "exportarExcelToolStripMenuItem";
-            this.exportarExcelToolStripMenuItem.Size = new System.Drawing.Size(232, 26);
+            this.exportarExcelToolStripMenuItem.Size = new System.Drawing.Size(277, 34);
             this.exportarExcelToolStripMenuItem.Text = "Exportar Excel";
             this.exportarExcelToolStripMenuItem.Click += new System.EventHandler(this.ExportarExcelToolStripMenuItem_Click);
             // 
             // mantenimientoToolStripMenuItem
             // 
             this.mantenimientoToolStripMenuItem.Name = "mantenimientoToolStripMenuItem";
-            this.mantenimientoToolStripMenuItem.Size = new System.Drawing.Size(232, 26);
+            this.mantenimientoToolStripMenuItem.Size = new System.Drawing.Size(277, 34);
             this.mantenimientoToolStripMenuItem.Text = "Mantenimiento";
             this.mantenimientoToolStripMenuItem.Click += new System.EventHandler(this.MantenimientoToolStripMenuItem_Click);
             // 
             // calibarTemperaturaToolStripMenuItem
             // 
             this.calibarTemperaturaToolStripMenuItem.Name = "calibarTemperaturaToolStripMenuItem";
-            this.calibarTemperaturaToolStripMenuItem.Size = new System.Drawing.Size(232, 26);
+            this.calibarTemperaturaToolStripMenuItem.Size = new System.Drawing.Size(277, 34);
             this.calibarTemperaturaToolStripMenuItem.Text = "Calibrar Temperatura";
             this.calibarTemperaturaToolStripMenuItem.Click += new System.EventHandler(this.CalibarTemperaturaToolStripMenuItem_Click);
             // 
             // calibracionToolStripMenuItem
             // 
             this.calibracionToolStripMenuItem.Name = "calibracionToolStripMenuItem";
-            this.calibracionToolStripMenuItem.Size = new System.Drawing.Size(232, 26);
+            this.calibracionToolStripMenuItem.Size = new System.Drawing.Size(277, 34);
             this.calibracionToolStripMenuItem.Text = "Calibrar Ph";
             this.calibracionToolStripMenuItem.Click += new System.EventHandler(this.CalibracionToolStripMenuItem_Click);
             // 
             // referenciasPhToolStripMenuItem
             // 
             this.referenciasPhToolStripMenuItem.Name = "referenciasPhToolStripMenuItem";
-            this.referenciasPhToolStripMenuItem.Size = new System.Drawing.Size(232, 26);
+            this.referenciasPhToolStripMenuItem.Size = new System.Drawing.Size(277, 34);
             this.referenciasPhToolStripMenuItem.Text = "Referencias Ph";
             this.referenciasPhToolStripMenuItem.Click += new System.EventHandler(this.ReferenciasPhToolStripMenuItem_Click);
             // 
             // trasvaseToolStripMenuItem
             // 
             this.trasvaseToolStripMenuItem.Name = "trasvaseToolStripMenuItem";
-            this.trasvaseToolStripMenuItem.Size = new System.Drawing.Size(232, 26);
+            this.trasvaseToolStripMenuItem.Size = new System.Drawing.Size(277, 34);
             this.trasvaseToolStripMenuItem.Text = "Trasvase";
             this.trasvaseToolStripMenuItem.Click += new System.EventHandler(this.TrasvaseToolStripMenuItem_Click_1);
             // 
@@ -194,7 +195,7 @@
             this.ProyectoLabel.ForeColor = System.Drawing.SystemColors.Control;
             this.ProyectoLabel.Location = new System.Drawing.Point(12, 30);
             this.ProyectoLabel.Name = "ProyectoLabel";
-            this.ProyectoLabel.Size = new System.Drawing.Size(0, 25);
+            this.ProyectoLabel.Size = new System.Drawing.Size(0, 29);
             this.ProyectoLabel.TabIndex = 12;
             // 
             // buttonTerminar
@@ -237,6 +238,7 @@
             // 
             this.controlReactores5.BackColor = System.Drawing.Color.DarkSlateGray;
             this.controlReactores5.Enabled = false;
+            this.controlReactores5.ImagenReactor = ((System.Drawing.Image)(resources.GetObject("controlReactores5.ImagenReactor")));
             this.controlReactores5.Location = new System.Drawing.Point(13, 705);
             this.controlReactores5.Margin = new System.Windows.Forms.Padding(2);
             this.controlReactores5.Name = "controlReactores5";
@@ -247,6 +249,7 @@
             // 
             this.controlReactores4.BackColor = System.Drawing.Color.DarkSlateGray;
             this.controlReactores4.Enabled = false;
+            this.controlReactores4.ImagenReactor = ((System.Drawing.Image)(resources.GetObject("controlReactores4.ImagenReactor")));
             this.controlReactores4.Location = new System.Drawing.Point(13, 545);
             this.controlReactores4.Margin = new System.Windows.Forms.Padding(2);
             this.controlReactores4.Name = "controlReactores4";
@@ -257,6 +260,7 @@
             // 
             this.controlReactores3.BackColor = System.Drawing.Color.DarkSlateGray;
             this.controlReactores3.Enabled = false;
+            this.controlReactores3.ImagenReactor = ((System.Drawing.Image)(resources.GetObject("controlReactores3.ImagenReactor")));
             this.controlReactores3.Location = new System.Drawing.Point(13, 380);
             this.controlReactores3.Margin = new System.Windows.Forms.Padding(2);
             this.controlReactores3.Name = "controlReactores3";
@@ -267,17 +271,18 @@
             // 
             this.controlReactores2.BackColor = System.Drawing.Color.DarkSlateGray;
             this.controlReactores2.Enabled = false;
+            this.controlReactores2.ImagenReactor = ((System.Drawing.Image)(resources.GetObject("controlReactores2.ImagenReactor")));
             this.controlReactores2.Location = new System.Drawing.Point(13, 215);
             this.controlReactores2.Margin = new System.Windows.Forms.Padding(2);
             this.controlReactores2.Name = "controlReactores2";
             this.controlReactores2.Size = new System.Drawing.Size(1210, 145);
             this.controlReactores2.TabIndex = 7;
-            //this.controlReactores2.Load += new System.EventHandler(this.controlReactores2_Load);
             // 
             // controlReactores1
             // 
             this.controlReactores1.BackColor = System.Drawing.Color.DarkSlateGray;
             this.controlReactores1.Enabled = false;
+            this.controlReactores1.ImagenReactor = ((System.Drawing.Image)(resources.GetObject("controlReactores1.ImagenReactor")));
             this.controlReactores1.Location = new System.Drawing.Point(13, 50);
             this.controlReactores1.Margin = new System.Windows.Forms.Padding(2);
             this.controlReactores1.Name = "controlReactores1";
