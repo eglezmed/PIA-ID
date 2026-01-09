@@ -809,7 +809,7 @@
             this.groupBox3.Size = new System.Drawing.Size(274, 200);
             this.groupBox3.TabIndex = 10;
             this.groupBox3.TabStop = false;
-            this.groupBox3.Text = "Colón Transaverso";
+            this.groupBox3.Text = "Colón Transverso";
             // 
             // button25
             // 
