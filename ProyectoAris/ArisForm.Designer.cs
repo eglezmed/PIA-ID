@@ -43,12 +43,12 @@
             this.buttonTerminar = new System.Windows.Forms.Button();
             this.buttonStopAll = new System.Windows.Forms.Button();
             this.buttonExpand = new System.Windows.Forms.Button();
+            this.toolTipP = new System.Windows.Forms.ToolTip(this.components);
             this.controlReactores5 = new ProyectoAris.ControlReactores();
             this.controlReactores4 = new ProyectoAris.ControlReactores();
             this.controlReactores3 = new ProyectoAris.ControlReactores();
             this.controlReactores2 = new ProyectoAris.ControlReactores();
             this.controlReactores1 = new ProyectoAris.ControlReactores();
-            this.toolTipP = new System.Windows.Forms.ToolTip(this.components);
             this.menuStripP.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.splitContainerPrincipal)).BeginInit();
             this.splitContainerPrincipal.Panel1.SuspendLayout();
@@ -293,7 +293,7 @@
             // 
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
             this.AutoScroll = true;
-            this.BackColor = System.Drawing.SystemColors.ControlLightLight;
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.ClientSize = new System.Drawing.Size(1262, 967);
             this.Controls.Add(this.menuStripP);
             this.Controls.Add(this.splitContainerPrincipal);
@@ -302,7 +302,7 @@
             this.Name = "ArisForm";
             this.ShowIcon = false;
             this.StartPosition = System.Windows.Forms.FormStartPosition.Manual;
-            this.Text = "Nuk";
+            this.Text = "Control UKUX v1";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.ArisForm_FormClosing);
             this.menuStripP.ResumeLayout(false);
             this.menuStripP.PerformLayout();

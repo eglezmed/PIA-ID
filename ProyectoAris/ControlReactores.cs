@@ -220,5 +220,10 @@ namespace ProyectoAris {
             ModuloGroupBox.ForeColor=color;
 
         }
+
+        private void ControlReactores_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
