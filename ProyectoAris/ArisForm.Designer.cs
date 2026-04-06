@@ -43,12 +43,12 @@
             this.buttonTerminar = new System.Windows.Forms.Button();
             this.buttonStopAll = new System.Windows.Forms.Button();
             this.buttonExpand = new System.Windows.Forms.Button();
-            this.toolTipP = new System.Windows.Forms.ToolTip(this.components);
             this.controlReactores5 = new ProyectoAris.ControlReactores();
             this.controlReactores4 = new ProyectoAris.ControlReactores();
             this.controlReactores3 = new ProyectoAris.ControlReactores();
             this.controlReactores2 = new ProyectoAris.ControlReactores();
             this.controlReactores1 = new ProyectoAris.ControlReactores();
+            this.toolTipP = new System.Windows.Forms.ToolTip(this.components);
             this.menuStripP.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.splitContainerPrincipal)).BeginInit();
             this.splitContainerPrincipal.Panel1.SuspendLayout();
